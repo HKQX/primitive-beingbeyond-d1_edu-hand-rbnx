@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robonix-d1-edu-hand"
+version = "0.1.0"
+description = "D1 EDU dexterous-hand primitive (standard hand contracts)"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "grpcio>=1.76", "beingbeyond-d1-edu-sdk"]
+
+[tool.setuptools.packages.find]
+include = ["d1_hand*"]
